@@ -1,0 +1,20 @@
+# Dossiers de build et export
+build/
+dist/
+
+# NetBeans private config
+nbproject/private/
+
+# Logs et fichiers temporaires
+*.log
+*.tmp
+*.bak
+
+# IDE spécifiques
+*.classpath
+*.project
+*.iml
+
+# Fichiers système
+.DS_Store
+Thumbs.db
